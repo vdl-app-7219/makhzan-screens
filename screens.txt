@@ -1,0 +1,60 @@
+شاشات نظام مخزن الجملة — نسخة تجريبية ببيانات وهمية
+
+== المخزون
+ - الرئيسية — نظرة عامة : https://makhzan-screens.rady-shop.workers.dev/img/01-home.png
+ - الأصناف — قائمة : https://makhzan-screens.rady-shop.workers.dev/img/02-items-list.png
+ - الأصناف — عرض مضغوط : https://makhzan-screens.rady-shop.workers.dev/img/02b-items-dense.png
+ - الأصناف — كانبان : https://makhzan-screens.rady-shop.workers.dev/img/02c-items-kanban.png
+ - كارت الصنف : https://makhzan-screens.rady-shop.workers.dev/img/03-item-card.png
+ - الحركات : https://makhzan-screens.rady-shop.workers.dev/img/04-movements.png
+ - أماكن التخزين : https://makhzan-screens.rady-shop.workers.dev/img/05-locations.png
+ - الفروع وأذون النقل : https://makhzan-screens.rady-shop.workers.dev/img/07-branches.png
+ - أذون التحويل : https://makhzan-screens.rady-shop.workers.dev/img/06-transfers.png
+ - العينات مع العملاء : https://makhzan-screens.rady-shop.workers.dev/img/07-samples.png
+ - الجرد : https://makhzan-screens.rady-shop.workers.dev/img/08-stocktake.png
+
+== المشتريات
+ - أوامر الشراء : https://makhzan-screens.rady-shop.workers.dev/img/09-purchase-orders.png
+ - استلام مباشر : https://makhzan-screens.rady-shop.workers.dev/img/10-direct-receipt.png
+
+== المبيعات
+ - قائمة المبيعات : https://makhzan-screens.rady-shop.workers.dev/img/11-sales-list.png
+ - فاتورة بيع جديدة : https://makhzan-screens.rady-shop.workers.dev/img/12-new-invoice.png
+ - المرتجعات : https://makhzan-screens.rady-shop.workers.dev/img/13-returns.png
+
+== العملاء والموردون
+ - العملاء : https://makhzan-screens.rady-shop.workers.dev/img/14-customers.png
+ - الموردون : https://makhzan-screens.rady-shop.workers.dev/img/15-suppliers.png
+ - كشف حساب عميل : https://makhzan-screens.rady-shop.workers.dev/img/16-customer-statement.png
+ - كشف حساب مورد : https://makhzan-screens.rady-shop.workers.dev/img/17-supplier-statement.png
+ - المدفوعات : https://makhzan-screens.rady-shop.workers.dev/img/18-payments.png
+ - الشيكات : https://makhzan-screens.rady-shop.workers.dev/img/19-cheques.png
+
+== المحاسبة
+ - دليل الحسابات : https://makhzan-screens.rady-shop.workers.dev/img/20-chart-of-accounts.png
+ - دفتر اليومية — القيود : https://makhzan-screens.rady-shop.workers.dev/img/41-journal.png
+
+== التقارير
+ - الرصيد الحالي : https://makhzan-screens.rady-shop.workers.dev/img/21-reports-stock.png
+ - تحت الحد / طلب : https://makhzan-screens.rady-shop.workers.dev/img/22-reports-low.png
+ - حركة صنف : https://makhzan-screens.rady-shop.workers.dev/img/23-reports-item-move.png
+ - أصناف ساكنة : https://makhzan-screens.rady-shop.workers.dev/img/24-reports-idle.png
+ - قيمة المخزون : https://makhzan-screens.rady-shop.workers.dev/img/25-reports-value.png
+ - الشيكات : https://makhzan-screens.rady-shop.workers.dev/img/26-reports-cheques.png
+
+== الإدارة والإعدادات
+ - المستخدمون والصلاحيات : https://makhzan-screens.rady-shop.workers.dev/img/27-users.png
+ - المواسم : https://makhzan-screens.rady-shop.workers.dev/img/28-seasons.png
+ - الإعدادات — بيانات المخزن : https://makhzan-screens.rady-shop.workers.dev/img/29-settings-org.png
+ - الإعدادات — الحساب والدخول : https://makhzan-screens.rady-shop.workers.dev/img/31-set-account.png
+ - الإعدادات — شاشة الدخول : https://makhzan-screens.rady-shop.workers.dev/img/32-set-login.png
+ - الإعدادات — الطباعة : https://makhzan-screens.rady-shop.workers.dev/img/33-set-print.png
+ - الإعدادات — ترقيم المستندات : https://makhzan-screens.rady-shop.workers.dev/img/34-set-docs.png
+ - الإعدادات — الضريبة والعملة : https://makhzan-screens.rady-shop.workers.dev/img/35-set-tax.png
+ - الإعدادات — القوايم : https://makhzan-screens.rady-shop.workers.dev/img/36-set-lookups.png
+ - الإعدادات — النسخ الاحتياطي : https://makhzan-screens.rady-shop.workers.dev/img/37-set-backup.png
+ - الإعدادات — سجل النشاط : https://makhzan-screens.rady-shop.workers.dev/img/38-set-audit.png
+ - الإعدادات — المظهر : https://makhzan-screens.rady-shop.workers.dev/img/39-set-theme.png
+ - الإشعارات : https://makhzan-screens.rady-shop.workers.dev/img/40-notifications.png
+ - الدليل والدعم : https://makhzan-screens.rady-shop.workers.dev/img/30-support.png
+ - شاشة الدخول : https://makhzan-screens.rady-shop.workers.dev/img/42-login.png
